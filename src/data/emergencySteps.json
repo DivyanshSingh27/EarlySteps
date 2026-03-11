@@ -1,0 +1,179 @@
+{
+  "snake_bite": {
+    "title": "Snake Bite",
+    "description": "Emergency steps for dealing with a venomous or unknown snake bite.",
+    "icon": "Activity",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Stay calm and reassure the victim",
+        "description": "Panic increases heart rate and spreads venom faster. Keep the patient still.",
+        "image": "/images/snakebite-step1.jpg",
+        "dos": [
+          {
+            "title": "Keep limb immobilized",
+            "desc": "Keep the limb still and supported below heart level."
+          },
+          {
+            "title": "Remove jewelry or tight clothing",
+            "desc": "Swelling may occur quickly, causing circulation issues."
+          },
+          {
+            "title": "Clean the wound gently",
+            "desc": "Wash away surface dirt and bacteria with soap and water."
+          }
+        ],
+        "donts": [
+          {
+            "title": "Do not apply a tourniquet or tight bandage",
+            "desc": "Restricting blood flow can cause severe tissue damage."
+          },
+          {
+            "title": "Do not cut the wound or suck venom",
+            "desc": "This can worsen the injury or cause serious infection."
+          },
+          {
+            "title": "Do not apply ice or submerge in water",
+            "desc": "Extreme cold does not stop venom spread and freezes the tissue."
+          }
+        ]
+      }
+    ]
+  },
+  "burns": {
+    "title": "Burns",
+    "description": "Immediate critical care for thermal burns and scalds.",
+    "icon": "Flame",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Cool the burn immediately",
+        "description": "Hold the burned area under cool running water for at least 10-20 minutes.",
+        "image": "/images/burns-step1.jpg",
+        "dos": [
+          {
+            "title": "Use cool, running water",
+            "desc": "This lowers skin temperature and stops the burning process."
+          },
+          {
+            "title": "Remove tight items",
+            "desc": "Take off rings or tight clothing before the area swells."
+          }
+        ],
+        "donts": [
+          {
+            "title": "Do not use ice",
+            "desc": "Ice can cause frostbite and further damage delicate skin."
+          },
+          {
+            "title": "Do not pop blisters",
+            "desc": "Blisters protect from infection; popping them invites bacteria."
+          },
+          {
+            "title": "Do not apply butter or ointments",
+            "desc": "These trap heat and can cause severe infections."
+          }
+        ]
+      }
+    ]
+  },
+  "fracture": {
+    "title": "Fracture",
+    "description": "First aid guidance for a suspected broken bone.",
+    "icon": "Bone",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Immobilize the injured area",
+        "description": "Do not attempt to realign the bone. Keep the joint above and below the fracture still.",
+        "image": "/images/fracture-step1.jpg",
+        "dos": [
+          {
+            "title": "Stop any bleeding",
+            "desc": "Apply pressure with a sterile bandage if the bone broke the skin."
+          },
+          {
+            "title": "Apply a cold pack",
+            "desc": "Wrap ice in a cloth and apply to reduce swelling."
+          }
+        ],
+        "donts": [
+          {
+            "title": "Do not move the victim",
+            "desc": "Unless they are in immediate danger, wait for paramedics."
+          },
+          {
+            "title": "Do not test the mobility",
+            "desc": "Do not ask them to move it to 'see if it is broken'."
+          }
+        ]
+      }
+    ]
+  },
+  "choking": {
+    "title": "Choking",
+    "description": "Life-saving maneuvers for an obstructed airway.",
+    "icon": "Wind",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Perform the Heimlich Maneuver",
+        "description": "Give 5 back blows followed by 5 abdominal thrusts.",
+        "image": "/images/choking-step1.jpg",
+        "dos": [
+          {
+            "title": "Stand behind the person",
+            "desc": "Place your arms around their waist."
+          },
+          {
+            "title": "Make a fist",
+            "desc": "Place the thumb side just above their navel."
+          }
+        ],
+        "donts": [
+          {
+            "title": "Do not perform a blind finger sweep",
+            "desc": "You might push the object further down the throat."
+          },
+          {
+            "title": "Do not give them water",
+            "desc": "Fluids can bypass the lungs and worsen the obstruction."
+          }
+        ]
+      }
+    ]
+  },
+  "heart_attack": {
+    "title": "Heart Attack",
+    "description": "Guidance for suspected myocardial infarction (heart attack).",
+    "icon": "HeartPulse",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Call emergency and have them rest",
+        "description": "Have the person sit down, rest, and try to keep calm.",
+        "image": "/images/heart_attack-step1.jpg",
+        "dos": [
+          {
+            "title": "Loosen tight clothing",
+            "desc": "Unbutton collars and loosen belts to ease breathing."
+          },
+          {
+            "title": "Offer aspirin if instructed",
+            "desc": "If the 911 dispatcher advises, have them chew a regular aspirin."
+          }
+        ],
+        "donts": [
+          {
+            "title": "Do not leave them alone",
+            "desc": "Stay with them continuously until help arrives."
+          },
+          {
+            "title": "Do not let them deny symptoms",
+            "desc": "Many dismiss chest pain as indigestion. Act immediately."
+          }
+        ]
+      }
+    ]
+  }
+}
